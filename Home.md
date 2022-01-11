@@ -1,6 +1,6 @@
 # TABLE OF CONTENTS
 * [[OVERVIEW]]
-**[[General Notes]]
+  *[[General Notes]]
 * [[REQUIREMENTS]]
 * [[TECHNICAL FOCUS]]
 * [[USER PROFILE]]
