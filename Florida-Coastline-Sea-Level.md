@@ -1,0 +1,3 @@
+_This is for a future build of the game:_
+
+This showcases the effect of CO2 on related systems in the world. For instance, sea level does not seem to be caused by CO2 emission increases, but because of an increase in temperature and a decrease in polar ice volume, the effect is that levels in the sea could rise dramatically. This could be a very effective environment to test the strength of all our various simulated systems, and thus is best for a future build of the game.
