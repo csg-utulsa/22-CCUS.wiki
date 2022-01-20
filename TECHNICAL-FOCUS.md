@@ -1,0 +1,5 @@
+**We will be using a VR device to fully simulate a 3D environment** that can be traversed in a limited fashion. The user can experience the change of the environment based on how much CO2 is present, and will be able to switch between different 3D environments to ascertain how well they are doing.
+
+**Besides this, our interdisciplinary focus is between ourselves and petroleum engineer professionals,** who have firsthand experience with carbon emissions and CCUS. We are looking to create a very realistic model of carbon dioxide and CCUS relationships, and to do that we are utilizing the latest data about carbon dioxide concentrations in the environment.
+
+**An additional interdisciplinary focus is the relationships between CO2 levels and various sensitive environments.** To accurately simulate what happens in each sensitive environment, we need data on how much CO2 can be present in the area before the environment begins to be affected. To do so, we are obtaining reliable data from environmental engineers about the current state of sensitive environments and what they need to stay hospitable.
