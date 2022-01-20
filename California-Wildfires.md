@@ -1,0 +1,3 @@
+This environment is of the California tree and grassland regions, and exhibits the effect of carbon dioxide on overall temperatures and danger to humans. It measures the effects of carbon dioxide on the overall temperature level of the area and the drought conditions that it creates, which can then lead to dramatic and intense wildfires. 
+
+This is of use to players because they can see CO2 having a direct effect on people's lives and property. To model this properly, we will need to discuss the implications of rising temperature and CO2 levels in California with an environmental engineer or climate change scientist based in California.
