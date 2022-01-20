@@ -1,0 +1,1 @@
+List of all assets used in Unity (more will be added as project continues):
