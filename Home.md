@@ -10,3 +10,7 @@
 * [[USER FEEDBACK REPORT]]
 * [[ASSET LIST]]
 * [[RESEARCH PAPERS]]
+  * [[CCUS Research]]
+  * [[Environment Research]]
+  * [[Simulation VR Research]]
+  * [[Simulation-Important Numbers]]
