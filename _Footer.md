@@ -1,1 +1,1 @@
-[Return to Wiki](https://github.com/csg-utulsa/22-CCUS/wiki)
+[Return to Main Wiki Page](https://github.com/csg-utulsa/22-CCUS/wiki)
