@@ -1,8 +1,8 @@
 We will be using at least five different types of environments in the finished simulation of this game (subject to change):
 
-[[Coral Reef of Australia]]
-
 [[California Wildfires]]
+
+[[Coral Reef of Australia]]
 
 [[Antarctica and Glaciers]]
 
