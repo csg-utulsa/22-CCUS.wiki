@@ -14,3 +14,6 @@
   * [[Environment Research]]
   * [[Simulation VR Research]]
   * [[Simulation-Important Numbers]]
+  * [Greenhouse Gasses, Climate Change and Migration PPT](https://github.com/csg-utulsa/22-CCUS/blob/main/References/GreenhouseGasses.pptx)
+
+
