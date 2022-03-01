@@ -29,7 +29,7 @@ CCUS Implementation Cost:
 
 Important constants:
 
-43 billion tons of CO2 added to atmosphere in 2017
+43 billion tons of CO2 added to atmosphere in 2013
 9-9.5 ppm of CO2 added to atmosphere
 Air CCUS costs: $230 per ton
 
