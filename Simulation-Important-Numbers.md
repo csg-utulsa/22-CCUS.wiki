@@ -28,3 +28,12 @@ Link: https://clearpath.org/tech-101/the-many-exciting-types-of-carbon-capture/#
 The below link describes the cost for implementing every variety of carbon capture. Which is actually great. This way we have current AND projected costs for each variety of carbon capture. Yikes!
 
 Link: https://ohiorivervalleyinstitute.org/wp-content/uploads/2021/10/CCUS-Report-FINAL-3.pdf
+
+
+The Below describes how temperature correlates with CO2. We can use this to develop a very simple calculation to determine the rise in temperature if it depends solely on CO2 in the environment.
+
+Link: https://link.springer.com/article/10.1007/s10584-017-1978-0/figures/1
+
+According to this, there is about a 66 ppm rise in temperature for every 0.4 degree C raise in temperature. Extrapolating this out to a linear relationship, we can see that 165 ppm of CO2 will correspond to about a 1.0 degree C raise.
+
+165 ppm CO2 = 1.0 degree C raise.
