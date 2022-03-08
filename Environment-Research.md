@@ -2,3 +2,4 @@ Since the start of the industrial revolution, The pH of the ocean (average) has 
 
 Link for Reference: https://www.climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide
 
+Small rises in temperature can make for dramatic increases in wildfire likelihood: https://earthsky.org/earth/climate-change-2-degrees-celsius-impact-wildfire-risk/
