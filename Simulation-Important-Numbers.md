@@ -37,3 +37,15 @@ Link: https://link.springer.com/article/10.1007/s10584-017-1978-0/figures/1
 According to this, there is about a 66 ppm rise in temperature for every 0.4 degree C raise in temperature. Extrapolating this out to a linear relationship, we can see that 165 ppm of CO2 will correspond to about a 1.0 degree C raise.
 
 165 ppm CO2 = 1.0 degree C raise.
+
+Link to Wildfire Likelihood: https://iopscience.iop.org/article/10.1088/1748-9326/abe675
+
+1.5 C = 2.7 F
+
+2.0 C = 3.6 F
+
+"we found that the global-mean of FAR for extreme events reaches 0.32 in the 1.5 °C scenario and 0.47 in the 2.0 °C scenario"
+
+Sacramento, California is at average temp of 91.0 F (32.8 C) in summer.
+Thus, an average temperature of 94.6 F should be avoided as that's almost a half-chance of extreme weather occurring.
+
