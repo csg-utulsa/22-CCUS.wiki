@@ -1,1 +1,3 @@
 This simulation project seeks to demonstrate the effectiveness of Carbon Capture, Utilization, and Storage (CCUS) on the world environment. It does so by simulating a world where the player has agency to change carbon dioxide policies, attempting to slow its effects on the environment and hopefully preserve sensitive environments.
+
+CURRENT Project Projection 03/22/22: Main screen, tutorial level with videos, and a single simulated area for CCUS conditions with real-time predictions for the level of carbon in the environment based off of carbon capturing.
