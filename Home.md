@@ -17,6 +17,6 @@
   * [Greenhouse Gasses, Climate Change and Migration PPT](https://github.com/csg-utulsa/22-CCUS/blob/main/References/GreenhouseGasses.pptx)
 * [[CALCULATIONS AND FORMULAS]]
 * [[Game Specifications]]
-* [[Current Status Update for CCUS Simulation Alpha-Review]]
+* [[Current Status Report for Alpha Build of CCUS Simulation]]
 
 
