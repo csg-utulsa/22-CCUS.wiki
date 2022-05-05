@@ -3,7 +3,7 @@ CCUS TEAM SPRING 2022:
 <br> Fatih Okan
 <br> Issa Al Rubaye
 <br> Coleton Wheeler
-<br>
+<br> <br> <br>
 Below are the many valuable resources and people that helped make this simulation a reality:
 
 Professor Sammy Haddad (sma7934@utulsa.edu): His initial introduction into carbon capture and the science behind it was invaluable to kick-start this project. <br> <br>
