@@ -7,7 +7,6 @@
   * [[USER FEEDBACK REPORT]]
   * [[Game Specifications]]
   * [[Builds of CCUS Simulation]]
-    * [[Alpha Build]]
 * [[DEVELOPMENT]]
   * [[CALCULATIONS AND FORMULAS]]
   * [[USER INTERACTION]]
