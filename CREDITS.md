@@ -5,7 +5,7 @@ CCUS TEAM SPRING 2022:
 <br> Coleton Wheeler
 <br> <br> <br>
 
-CCUS TURC MEMBERS 2022:
+CCUS T.U.R.C. MEMBERS 2022:
 <br> Brennan Gillespie
 <br> William Pittenger
 <br> Dineshi Abeyagunawardene
